@@ -35,6 +35,7 @@ const T = {
     'menu.support': '🛟 Support',
     'menu.language': '🌐 Language',
     'menu.refer': '🎁 Refer',
+    'menu.group': '💬 Group Chat',
     'menu.balance': '💰 Balance', 'menu.status': '📊 Status', 'menu.orders': '📦 Orders', 'menu.bind': '🔗 Bind', 'menu.help': '📋 Help',
     'menu.mainMsg': '👋 <b>Main Menu</b>\n\nSelect an option:',
     'buy.menuMsg': '🌍 <b>Buy Accounts</b>\n\nChoose a purchase type:',
@@ -183,6 +184,7 @@ const T = {
     'menu.support': '🛟 সাপোর্ট',
     'menu.language': '🌐 ভাষা',
     'menu.refer': '🎁 রেফার',
+    'menu.group': '💬 গ্রুপ চ্যাট',
     'menu.balance': '💰 ব্যালেন্স', 'menu.status': '📊 স্ট্যাটাস', 'menu.orders': '📦 অর্ডার', 'menu.bind': '🔗 বাইন্ড', 'menu.help': '📋 সাহায্য',
     'menu.mainMsg': '👋 <b>প্রধান মেনু</b>\n\nএকটি অপশন নির্বাচন করুন:',
     'buy.menuMsg': '🌍 <b>অ্যাকাউন্ট কিনুন</b>\n\nক্রয়ের ধরন নির্বাচন করুন:',
@@ -322,6 +324,7 @@ const T = {
     'menu.myaccount': '👤 Mi Cuenta', 'menu.reward': '💰 Precio de Venta', 'menu.withdraw': '💸 Retirar',
     'menu.premium': '⭐ Premium', 'menu.stars': '⭐ Estrellas', 'menu.channel': '📢 Canal',
     'menu.support': '🛟 Soporte', 'menu.language': '🌐 Idioma', 'menu.refer': '🎁 Referir',
+    'menu.group': '💬 Chat grupal',
     'menu.balance': '💰 Saldo', 'menu.status': '📊 Estado', 'menu.orders': '📦 Pedidos', 'menu.bind': '🔗 Vincular', 'menu.help': '📋 Ayuda',
     'menu.mainMsg': '👋 <b>Menú Principal</b>\n\nSelecciona una opción:',
     'buy.menuMsg': '🌍 <b>Comprar Cuentas</b>\n\nElige un tipo:',
@@ -390,6 +393,7 @@ const T = {
     'menu.myaccount': '👤 Mon Compte', 'menu.reward': '💰 Prix de Vente', 'menu.withdraw': '💸 Retirer',
     'menu.premium': '⭐ Premium', 'menu.stars': '⭐ Étoiles', 'menu.channel': '📢 Canal',
     'menu.support': '🛟 Support', 'menu.language': '🌐 Langue', 'menu.refer': '🎁 Parrainer',
+    'menu.group': '💬 Chat de groupe',
     'menu.balance': '💰 Solde', 'menu.status': '📊 Statut', 'menu.orders': '📦 Commandes', 'menu.bind': '🔗 Lier', 'menu.help': '📋 Aide',
     'menu.mainMsg': '👋 <b>Menu Principal</b>\n\nChoisissez une option :',
     'buy.menuMsg': '🌍 <b>Acheter des Comptes</b>\n\nChoisissez un type :',
@@ -454,6 +458,7 @@ const T = {
     'menu.myaccount': '👤 Mein Konto', 'menu.reward': '💰 Verkaufspreis', 'menu.withdraw': '💸 Auszahlen',
     'menu.premium': '⭐ Premium', 'menu.stars': '⭐ Sterne', 'menu.channel': '📢 Kanal',
     'menu.support': '🛟 Support', 'menu.language': '🌐 Sprache', 'menu.refer': '🎁 Werben',
+    'menu.group': '💬 Gruppenchat',
     'menu.balance': '💰 Guthaben', 'menu.status': '📊 Status', 'menu.orders': '📦 Bestellungen', 'menu.bind': '🔗 Verknüpfen', 'menu.help': '📋 Hilfe',
     'menu.mainMsg': '👋 <b>Hauptmenü</b>\n\nOption wählen:',
     'buy.menuMsg': '🌍 <b>Konten Kaufen</b>\n\nTyp wählen:',
@@ -518,6 +523,7 @@ const T = {
     'menu.myaccount': '👤 Minha Conta', 'menu.reward': '💰 Preço de Venda', 'menu.withdraw': '💸 Sacar',
     'menu.premium': '⭐ Premium', 'menu.stars': '⭐ Estrelas', 'menu.channel': '📢 Canal',
     'menu.support': '🛟 Suporte', 'menu.language': '🌐 Idioma', 'menu.refer': '🎁 Indicar',
+    'menu.group': '💬 Chat do grupo',
     'menu.balance': '💰 Saldo', 'menu.status': '📊 Status', 'menu.orders': '📦 Pedidos', 'menu.bind': '🔗 Vincular', 'menu.help': '📋 Ajuda',
     'menu.mainMsg': '👋 <b>Menu Principal</b>\n\nEscolha uma opção:',
     'buy.menuMsg': '🌍 <b>Comprar Contas</b>\n\nEscolha um tipo:',
@@ -582,6 +588,7 @@ const T = {
     'menu.myaccount': '👤 Мой Аккаунт', 'menu.reward': '💰 Цена Продажи', 'menu.withdraw': '💸 Вывод',
     'menu.premium': '⭐ Премиум', 'menu.stars': '⭐ Звёзды', 'menu.channel': '📢 Канал',
     'menu.support': '🛟 Поддержка', 'menu.language': '🌐 Язык', 'menu.refer': '🎁 Реферал',
+    'menu.group': '💬 Групповой чат',
     'menu.balance': '💰 Баланс', 'menu.status': '📊 Статус', 'menu.orders': '📦 Заказы', 'menu.bind': '🔗 Привязать', 'menu.help': '📋 Помощь',
     'menu.mainMsg': '👋 <b>Главное Меню</b>\n\nВыберите опцию:',
     'buy.menuMsg': '🌍 <b>Купить Аккаунты</b>\n\nВыберите тип:',
@@ -646,6 +653,7 @@ const T = {
     'menu.myaccount': '👤 حسابي', 'menu.reward': '💰 سعر البيع', 'menu.withdraw': '💸 سحب',
     'menu.premium': '⭐ بريميوم', 'menu.stars': '⭐ نجوم', 'menu.channel': '📢 قناة',
     'menu.support': '🛟 دعم', 'menu.language': '🌐 اللغة', 'menu.refer': '🎁 إحالة',
+    'menu.group': '💬 الدردشة الجماعية',
     'menu.balance': '💰 الرصيد', 'menu.status': '📊 الحالة', 'menu.orders': '📦 الطلبات', 'menu.bind': '🔗 ربط', 'menu.help': '📋 مساعدة',
     'menu.mainMsg': '👋 <b>القائمة الرئيسية</b>\n\nاختر خياراً:',
     'buy.menuMsg': '🌍 <b>شراء حسابات</b>\n\nاختر نوعاً:',
@@ -710,6 +718,7 @@ const T = {
     'menu.myaccount': '👤 मेरा खाता', 'menu.reward': '💰 बिक्री मूल्य', 'menu.withdraw': '💸 निकासी',
     'menu.premium': '⭐ प्रीमियम', 'menu.stars': '⭐ स्टार', 'menu.channel': '📢 चैनल',
     'menu.support': '🛟 सहायता', 'menu.language': '🌐 भाषा', 'menu.refer': '🎁 रेफर',
+    'menu.group': '💬 ग्रुप चैट',
     'menu.balance': '💰 बैलेंस', 'menu.status': '📊 स्थिति', 'menu.orders': '📦 ऑर्डर', 'menu.bind': '🔗 बाइन्ड', 'menu.help': '📋 सहायता',
     'menu.mainMsg': '👋 <b>मुख्य मेनू</b>\n\nएक विकल्प चुनें:',
     'buy.menuMsg': '🌍 <b>खाते खरीदें</b>\n\nप्रकार चुनें:',
@@ -774,6 +783,7 @@ const T = {
     'menu.myaccount': '👤 我的账户', 'menu.reward': '💰 售价', 'menu.withdraw': '💸 提现',
     'menu.premium': '⭐ 高级', 'menu.stars': '⭐ 星星', 'menu.channel': '📢 频道',
     'menu.support': '🛟 支持', 'menu.language': '🌐 语言', 'menu.refer': '🎁 推荐',
+    'menu.group': '💬 群聊',
     'menu.balance': '💰 余额', 'menu.status': '📊 状态', 'menu.orders': '📦 订单', 'menu.bind': '🔗 绑定', 'menu.help': '📋 帮助',
     'menu.mainMsg': '👋 <b>主菜单</b>\n\n选择一个选项：',
     'buy.menuMsg': '🌍 <b>购买账户</b>\n\n选择类型：',
@@ -875,7 +885,7 @@ export function buildReplyKeyboard(lang, opts) {
     [{ text: t(L, 'menu.myaccount') }],
   ];
   keyboard.push([{ text: t(L, 'menu.channel') }, { text: t(L, 'menu.support') }]);
-  keyboard.push([{ text: t(L, 'menu.language') }, { text: '💬 Group Chat' }]);
+  keyboard.push([{ text: t(L, 'menu.language') }, { text: t(L, 'menu.group') }]);
   return { keyboard, resize_keyboard: true };
 }
 
@@ -883,7 +893,7 @@ export function buildReplyKeyboard(lang, opts) {
 // This lets us route button presses regardless of the user's language.
 export function buildAllReplyActions() {
   const actions = {};
-  const keys = ['buy', 'topup', 'sell', 'myaccount', 'rewards', 'withdraw', 'premium', 'stars', 'channel', 'support', 'language', 'refer'];
+  const keys = ['buy', 'topup', 'sell', 'myaccount', 'rewards', 'withdraw', 'premium', 'stars', 'channel', 'support', 'language', 'refer', 'group'];
   for (const lang of Object.keys(T)) {
     for (const k of keys) {
       const menuKey = k === 'rewards' ? 'menu.reward' : `menu.${k}`;
