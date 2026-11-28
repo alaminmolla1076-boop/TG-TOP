@@ -183,6 +183,18 @@ export default async function handleCommand(base44, token, ctx) {
         ], replyTo);
         break;
       }
+    case 'group':
+      {
+        await tgSendMenu(token, chatId, `💬 <b>TG TOP Group Chat</b>\n\nJoin our official community group:`, [
+          [
+            {
+              text: '💬 Join Group Chat',
+              url: 'https://t.me/+ed7Log0sWJ01Nzk9'
+            }
+          ]
+        ], replyTo);
+        break;
+      }
     case 'refer':
       {
         if (!await requireUser()) break;
