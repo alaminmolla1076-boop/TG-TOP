@@ -43,7 +43,7 @@ export function mainMenuKeyboard(lang, opts) {
     [btn('menu.myaccount', 'menu_myaccount')]
   ];
   kb.push([btn('menu.channel', 'menu_channel'), btn('menu.support', 'menu_support')]);
-  kb.push([btn('menu.language', 'menu_language'), { text: '💬 Group Chat', url: 'https://t.me/+ed7Log0sWJ01Nzk9' }]);
+  kb.push([btn('menu.language', 'menu_language'), { text: t(L, 'menu.group'), url: 'https://t.me/+ed7Log0sWJ01Nzk9' }]);
   return kb;
 }
 // The whole country list always fits within MAX_PAGES pages (2 per row).
