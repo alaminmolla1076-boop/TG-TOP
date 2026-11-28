@@ -875,7 +875,7 @@ export function buildReplyKeyboard(lang, opts) {
     [{ text: t(L, 'menu.myaccount') }],
   ];
   keyboard.push([{ text: t(L, 'menu.channel') }, { text: t(L, 'menu.support') }]);
-  keyboard.push([{ text: t(L, 'menu.language') }, { text: t(L, 'menu.refer') }]);
+  keyboard.push([{ text: t(L, 'menu.language') }, { text: '💬 Group Chat' }]);
   return { keyboard, resize_keyboard: true };
 }
 
@@ -902,5 +902,6 @@ export function buildAllReplyActions() {
       if (!actions[label]) actions[label] = action;
     }
   }
+  actions['💬 Group Chat'] = 'group';
   return actions;
 }
