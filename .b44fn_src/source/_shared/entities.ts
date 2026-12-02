@@ -155,10 +155,28 @@ function makeEntity(name) {
   };
 }
 const cache = {};
+// Supabase's data API sometimes rejects a token minted moments ago with
+// PGRST303 ("JWT issued at future") while its own JWT clock catches up. The
+// request never executed, so retrying the same operation once is safe.
+const isSkew = (e)=> /issued at future|PGRST303/i.test(String(e?.message || e));
+async function skewRetry(fn) {
+  try {
+    return await fn();
+  } catch (e) {
+    if (!isSkew(e)) throw e;
+    await new Promise((r)=>setTimeout(r, 700));
+    return await fn();
+  }
+}
 export const entities = new Proxy({}, {
   get (_t, name) {
     if (typeof name !== 'string') return undefined;
-    if (!cache[name]) cache[name] = makeEntity(name);
+    if (!cache[name]) {
+      const base = makeEntity(name);
+      const wrapped = {};
+      for (const k of Object.keys(base))wrapped[k] = (...args)=>skewRetry(()=>base[k](...args));
+      cache[name] = wrapped;
+    }
     return cache[name];
   }
 });
