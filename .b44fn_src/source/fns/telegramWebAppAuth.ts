@@ -69,10 +69,12 @@ export default async function(req) {
       balance
     });
   } catch (error) {
+    const msg = error.message || String(error);
+    const transient = /issued at future|PGRST303/i.test(msg);
     return Response.json({
-      error: error.message || String(error)
+      error: transient ? 'Temporary server issue, please try again.' : msg
     }, {
-      status: 500
+      status: transient ? 503 : 500
     });
   }
 }
