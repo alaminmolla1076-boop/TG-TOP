@@ -2,7 +2,10 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 import { ENTITY_TABLE_MAP } from './tables.ts';
 // Service-role client: bypasses RLS, so every entity call below behaves exactly
 // like Base44's `asServiceRole.entities`.
-export const admin = createClient(Deno.env.get('SUPABASE_URL'), Deno.env.get('SUPABASE_SERVICE_ROLE_KEY'), {
+// Supabase's newer `sb_secret_...` key is rejected by the data API (PGRST303
+// "JWT issued at future") on this project, so the legacy service_role JWT is
+// used when it is configured.
+export const admin = createClient(Deno.env.get('SUPABASE_URL'), (Deno.env.get('LEGACY_SERVICE_ROLE_JWT') || Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')), {
   auth: {
     persistSession: false
   }
