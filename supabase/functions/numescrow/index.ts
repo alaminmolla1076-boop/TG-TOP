@@ -5,7 +5,7 @@
 // an admin verifies it on-chain and the hold is captured (seller paid, listing
 // and login credentials handed to the buyer).
 const SUPABASE_URL = (Deno.env.get("SUPABASE_URL") || "").replace(/\/+$/, "");
-const SERVICE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
+const SERVICE_KEY = (Deno.env.get("LEGACY_SERVICE_ROLE_JWT") || Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")) || "";
 const ANON_KEY = Deno.env.get("SUPABASE_ANON_KEY") || "";
 
 const CORS = {
