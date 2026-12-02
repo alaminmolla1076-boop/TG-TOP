@@ -4,7 +4,7 @@
 // project; callable only with the service role key, which never leaves this
 // edge runtime). Rows come back as JSON — identical shapes to before.
 export async function runSql(query) {
-  const sr = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') || '';
+  const sr = (Deno.env.get('LEGACY_SERVICE_ROLE_JWT') || Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')) || '';
   const r = await fetch(`${Deno.env.get('SUPABASE_URL')}/rest/v1/rpc/exec_json`, {
     method: 'POST',
     headers: {
